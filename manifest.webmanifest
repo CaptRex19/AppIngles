@@ -1,0 +1,21 @@
+{
+  "name": "AppEnglish - Aprende inglés B1-B2",
+  "short_name": "AppEnglish",
+  "description": "Vocabulario, flashcards, quiz, escritura y comprensión oral para aprender inglés B1-B2 enfocado al agente inmobiliario.",
+  "start_url": "./index.html",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "portrait",
+  "background_color": "#0f172a",
+  "theme_color": "#0f172a",
+  "lang": "es",
+  "categories": ["education", "productivity"],
+  "icons": [
+    { "src": "icon.svg", "sizes": "any", "type": "image/svg+xml", "purpose": "any maskable" }
+  ],
+  "shortcuts": [
+    { "name": "Flashcards", "url": "./index.html#flashcards" },
+    { "name": "Quiz", "url": "./index.html#quiz" },
+    { "name": "Escucha", "url": "./index.html#listening" }
+  ]
+}
